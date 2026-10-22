@@ -37,3 +37,5 @@ jobs:
           git add cpi.json
           git commit -m "TÜFE update $(date -u +%F)"
           git push
+
+# Registered on push after the initial import.
