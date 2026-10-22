@@ -1,0 +1,39 @@
+# Daily TÜFE mirror for Pupa (docs/DECISIONS.md D19). TÜİK publishes on the 3rd at 10:00 (TR);
+# the job runs every day at 10:05 TR so a release lands within minutes, and on demand.
+name: cpi
+
+on:
+  schedule:
+    - cron: "5 7 * * *" # 07:05 UTC = 10:05 Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cpi
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3 beautifulsoup4==4.12.3
+      - name: Fetch TÜFE
+        env:
+          # Optional: a free TCMB EVDS key as a repository secret, used only for months the page lacks.
+          EVDS_KEY: ${{ secrets.EVDS_KEY }}
+        run: python fetch_cpi.py cpi.json
+      - name: Commit when changed
+        run: |
+          if git diff --quiet -- cpi.json; then echo "cpi.json unchanged"; exit 0; fi
+          git config user.name "cpi-mirror"
+          git config user.email "cpi-mirror@users.noreply.github.com"
+          git add cpi.json
+          git commit -m "TÜFE update $(date -u +%F)"
+          git push
