@@ -1,0 +1,36 @@
+# Daily TCMB FX mirror for Pupa (OWN6). TCMB publishes today.xml on business days at about 15:30 (TR); the job runs
+# at 16:05 and 18:05 TR on weekdays (the second run catches a late bulletin), and on demand. Standard library only.
+name: tcmb
+
+on:
+  schedule:
+    - cron: "5 13,15 * * 1-5" # 13:05 and 15:05 UTC = 16:05 and 18:05 Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-commit
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch TCMB rates
+        run: python fetch_tcmb.py tcmb.json
+      - name: Commit when changed
+        run: |
+          if git diff --quiet -- tcmb.json; then echo "tcmb.json unchanged"; exit 0; fi
+          git config user.name "cpi-mirror"
+          git config user.email "cpi-mirror@users.noreply.github.com"
+          git add tcmb.json
+          git commit -m "TCMB rates $(jq -r .date tcmb.json)"
+          git pull --rebase -q
+          git push

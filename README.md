@@ -37,3 +37,16 @@ python fetch_cpi.py cpi.json
 
 If TCMB changes the page layout, the script refuses to write (fewer than 12 rows or implausible rates)
 and the run fails, so a bad parse never reaches the app; the app keeps its World Bank fallback.
+
+## TCMB daily FX rates (`tcmb.json`)
+
+`fetch_tcmb.py` reads TCMB's daily bulletin (`https://www.tcmb.gov.tr/kurlar/today.xml`, "Gösterge Niteliğindeki
+Merkez Bankası Kurları") and writes `tcmb.json`; `.github/workflows/tcmb.yml` runs it on weekdays at 16:05 and 18:05
+(Türkiye) and on demand, committing only when the bulletin changed. Standard library only. A broken or implausible
+bulletin (no USD, fewer than 10 currencies, an older date) is never written, so the app keeps the last good rates.
+Pupa shows these rates with the credit "Kaynak: TCMB".
+
+```json
+{ "source": "TCMB", "bulletin": "2026/238", "date": "2026-12-17",
+  "rates": { "USD": { "unit": 1, "forexBuying": 0, "forexSelling": 0, "banknoteBuying": 0, "banknoteSelling": 0 } } }
+```
