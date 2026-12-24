@@ -1,138 +1,138 @@
 {
- "bulletin": "2026/242",
- "date": "2026-12-23",
+ "bulletin": "2026/243",
+ "date": "2026-12-24",
  "rates": {
   "AED": {
-   "forexBuying": 13.9161,
-   "forexSelling": 14.0982,
+   "forexBuying": 13.9198,
+   "forexSelling": 14.1019,
    "unit": 1
   },
   "AUD": {
-   "banknoteBuying": 33.1436,
-   "banknoteSelling": 33.715,
-   "forexBuying": 33.2967,
-   "forexSelling": 33.5139,
+   "banknoteBuying": 33.2641,
+   "banknoteSelling": 33.8376,
+   "forexBuying": 33.4178,
+   "forexSelling": 33.6358,
    "unit": 1
   },
   "AZN": {
-   "forexBuying": 30.0654,
-   "forexSelling": 30.4588,
+   "forexBuying": 30.0744,
+   "forexSelling": 30.4679,
    "unit": 1
   },
   "CAD": {
-   "banknoteBuying": 35.5929,
-   "banknoteSelling": 36.0226,
-   "forexBuying": 35.7251,
-   "forexSelling": 35.8862,
+   "banknoteBuying": 35.6242,
+   "banknoteSelling": 36.0542,
+   "forexBuying": 35.7565,
+   "forexSelling": 35.9178,
    "unit": 1
   },
   "CHF": {
-   "banknoteBuying": 59.1179,
-   "banknoteSelling": 59.6762,
-   "forexBuying": 59.2067,
-   "forexSelling": 59.5869,
+   "banknoteBuying": 59.2176,
+   "banknoteSelling": 59.7769,
+   "forexBuying": 59.3066,
+   "forexSelling": 59.6874,
    "unit": 1
   },
   "CNY": {
-   "forexBuying": 7.6241,
-   "forexSelling": 7.7239,
+   "forexBuying": 7.6535,
+   "forexSelling": 7.7536,
    "unit": 1
   },
   "DKK": {
-   "banknoteBuying": 7.329,
-   "banknoteSelling": 7.3871,
-   "forexBuying": 7.3341,
-   "forexSelling": 7.3701,
+   "banknoteBuying": 7.3327,
+   "banknoteSelling": 7.3909,
+   "forexBuying": 7.3379,
+   "forexSelling": 7.3739,
    "unit": 1
   },
   "EUR": {
-   "banknoteBuying": 54.8722,
-   "banknoteSelling": 55.0921,
-   "forexBuying": 54.9107,
-   "forexSelling": 55.0096,
+   "banknoteBuying": 54.8951,
+   "banknoteSelling": 55.115,
+   "forexBuying": 54.9335,
+   "forexSelling": 55.0325,
    "unit": 1
   },
   "GBP": {
-   "banknoteBuying": 65.4571,
-   "banknoteSelling": 65.9432,
-   "forexBuying": 65.5029,
-   "forexSelling": 65.8444,
+   "banknoteBuying": 65.5036,
+   "banknoteSelling": 65.99,
+   "forexBuying": 65.5494,
+   "forexSelling": 65.8912,
    "unit": 1
   },
   "JPY": {
-   "banknoteBuying": 31.5871,
-   "banknoteSelling": 32.0356,
-   "forexBuying": 31.7044,
-   "forexSelling": 31.9143,
+   "banknoteBuying": 31.5572,
+   "banknoteSelling": 32.0053,
+   "forexBuying": 31.6744,
+   "forexSelling": 31.8841,
    "unit": 100
   },
   "KRW": {
-   "forexBuying": 0.03816,
-   "forexSelling": 0.03866,
+   "forexBuying": 0.03828,
+   "forexSelling": 0.03878,
    "unit": 1
   },
   "KWD": {
-   "banknoteBuying": 162.3492,
-   "banknoteSelling": 169.4829,
-   "forexBuying": 164.8215,
-   "forexSelling": 166.9782,
+   "banknoteBuying": 162.3977,
+   "banknoteSelling": 169.5335,
+   "forexBuying": 164.8708,
+   "forexSelling": 167.0281,
    "unit": 1
   },
   "KZT": {
-   "forexBuying": 0.11066,
-   "forexSelling": 0.11211,
+   "forexBuying": 0.1114,
+   "forexSelling": 0.11286,
    "unit": 1
   },
   "NOK": {
-   "banknoteBuying": 5.1473,
-   "banknoteSelling": 5.1975,
-   "forexBuying": 5.1509,
-   "forexSelling": 5.1856,
+   "banknoteBuying": 5.1517,
+   "banknoteSelling": 5.2019,
+   "forexBuying": 5.1553,
+   "forexSelling": 5.1899,
    "unit": 1
   },
   "PKR": {
-   "forexBuying": 0.1848,
-   "forexSelling": 0.18722,
+   "forexBuying": 0.18485,
+   "forexSelling": 0.18727,
    "unit": 1
   },
   "QAR": {
-   "forexBuying": 14.0211,
-   "forexSelling": 14.2046,
+   "forexBuying": 14.0266,
+   "forexSelling": 14.2102,
    "unit": 1
   },
   "RON": {
-   "forexBuying": 10.2077,
-   "forexSelling": 10.3413,
+   "forexBuying": 10.2123,
+   "forexSelling": 10.346,
    "unit": 1
   },
   "RUB": {
-   "forexBuying": 0.61954,
-   "forexSelling": 0.62765,
+   "forexBuying": 0.62224,
+   "forexSelling": 0.63038,
    "unit": 1
   },
   "SAR": {
-   "banknoteBuying": 13.5991,
-   "banknoteSelling": 13.8295,
-   "forexBuying": 13.7018,
-   "forexSelling": 13.7265,
+   "banknoteBuying": 13.6011,
+   "banknoteSelling": 13.8315,
+   "forexBuying": 13.7039,
+   "forexSelling": 13.7286,
    "unit": 1
   },
   "SEK": {
-   "banknoteBuying": 4.8609,
-   "banknoteSelling": 4.926,
-   "forexBuying": 4.8644,
-   "forexSelling": 4.9147,
+   "banknoteBuying": 4.8695,
+   "banknoteSelling": 4.9347,
+   "forexBuying": 4.8729,
+   "forexSelling": 4.9233,
    "unit": 1
   },
   "USD": {
-   "banknoteBuying": 51.3633,
-   "banknoteSelling": 51.5691,
-   "forexBuying": 51.3992,
-   "forexSelling": 51.4918,
+   "banknoteBuying": 51.3786,
+   "banknoteSelling": 51.5845,
+   "forexBuying": 51.4146,
+   "forexSelling": 51.5072,
    "unit": 1
   },
   "XDR": {
-   "forexBuying": 68.3118,
+   "forexBuying": 68.3615,
    "unit": 1
   }
  },
